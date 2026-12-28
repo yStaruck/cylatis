@@ -8,7 +8,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/resultado-escuro.webp">
-  <img src="docs/img/resultado-claro.webp" alt="Results screen: live simulation at 1 of 180 days, and the historical test in which the desk lost 17.4%" width="100%">
+  <img src="docs/img/resultado-claro.webp" alt="Results screen: live simulation at 4 of 180 days, and the historical test in which the desk lost 17.4%" width="100%">
 </picture>
 
 <sub>The app's interface is in Portuguese.</sub>

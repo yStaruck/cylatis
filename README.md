@@ -8,7 +8,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/resultado-escuro.webp">
-  <img src="docs/img/resultado-claro.webp" alt="Tela Resultado: simulação ao vivo com 1 de 180 dias e o teste do passado, em que a mesa perdeu 17,4%" width="100%">
+  <img src="docs/img/resultado-claro.webp" alt="Tela Resultado: simulação ao vivo com 4 de 180 dias e o teste do passado, em que a mesa perdeu 17,4%" width="100%">
 </picture>
 
 </div>
