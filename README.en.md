@@ -1,6 +1,6 @@
 <div align="center">
 
-# Crypto
+# Cylatis
 
 **A cryptocurrency simulator that runs on your PC: real prices, fictitious money and results reported as they are.**
 

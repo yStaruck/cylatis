@@ -1,6 +1,6 @@
 <div align="center">
 
-# Crypto
+# Cylatis
 
 **Simulador de criptomoedas que roda no seu PC: preços reais, dinheiro fictício e o resultado contado como ele é.**
 
