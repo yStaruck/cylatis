@@ -23,6 +23,7 @@ Today the desk trades with fictitious money.
 - **Two fictitious wallets:** short term, with trades of up to 7 days, and long term, up to 180. Buys stay among the 20 most traded coins.
 - **Four agents:** each follows a different idea, with its own wallet and journal, and is compared with simply holding Bitcoin.
 - **Risk:** the desk risks about 1% per trade, sets a stop on every one and pauses for 14 days if it falls 15%.
+- **Your real wallet, read-only:** Phantom and other Solana wallets, MetaMask and other Ethereum wallets, or Bitcoin. It asks only for the public address, never the key.
 - **Help agent:** explains the numbers in plain language with the AI on your PC. It does not decide trades.
 
 <picture>
@@ -51,7 +52,6 @@ Today the desk trades with fictitious money.
 | Holding Bitcoin | −4.4% | 67% | |
 
 - **Best agent so far:** Termostato returned 285.5% from January 2023 to June 2025, with a largest drop of 18.8%. Holding Bitcoin returned 543.9%, with a drop of 28.1%. It passed 5 of 6 criteria and failed to prove it was not luck.
-- **Your real wallet, read-only:** Phantom and other Solana wallets, MetaMask and other Ethereum wallets, or Bitcoin. It asks only for the public address, never the key.
 - **Real money is blocked.** The program has no code to send orders.
 
 ## Availability
