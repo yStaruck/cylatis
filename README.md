@@ -2,13 +2,15 @@
 
 # Cylatis
 
-**Simulador de criptomoedas que roda no seu PC: preços reais, dinheiro fictício e o resultado contado como ele é.**
+**Mesa de operações de cripto com agentes, no seu PC: preços reais, risco controlado e o resultado contado como ele é.**
+
+Hoje a mesa opera com dinheiro fictício.
 
 <sub>**Português** · [English](README.en.md)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/resultado-escuro.webp">
-  <img src="docs/img/resultado-claro.webp" alt="Tela Resultado: simulação ao vivo com 4 de 180 dias e o teste do passado, em que a mesa perdeu 17,4%" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/inicio-escuro.webp">
+  <img src="docs/img/inicio-claro.webp" alt="Tela Início: anel com as 72 moedas mais negociadas ao vivo, saldo fictício no centro e o que falta para a mesa comprar" width="100%">
 </picture>
 
 </div>
@@ -19,6 +21,7 @@
 - **Duas carteiras fictícias:** curto prazo, de até 7 dias, e longo prazo, de até 180.
 - **Comparação honesta:** cada resultado aparece ao lado de segurar Bitcoin e de não fazer nada.
 - **Quatro ideias em teste:** cada uma com carteira e diário próprios.
+- **Sua carteira real, só leitura:** Phantom e outras de Solana, MetaMask e outras de Ethereum, ou Bitcoin. Pede só o endereço público, nunca a chave.
 - **Agente de dúvidas:** explica em linguagem simples com a IA do seu PC. Ele não decide compras.
 
 <picture>
@@ -26,7 +29,17 @@
   <img src="docs/img/moedas-claro.webp" alt="Tela Moedas: lista com preços ao vivo, força, situação e o plano da mesa para a moeda escolhida" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/carteira-escuro.webp">
+  <img src="docs/img/carteira-claro.webp" alt="Tela Carteira: mostrador do saldo e o campo para ligar uma carteira pelo endereço público" width="100%">
+</picture>
+
 ## Onde o projeto está
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/resultado-escuro.webp">
+  <img src="docs/img/resultado-claro.webp" alt="Tela Resultado: simulação ao vivo e o teste do passado, em que a mesa perdeu 17,4%" width="100%">
+</picture>
 
 **Nenhuma estratégia passou em todos os testes.** Quem reprova não é ajustado para passar.
 

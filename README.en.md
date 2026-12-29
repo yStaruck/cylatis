@@ -2,13 +2,15 @@
 
 # Cylatis
 
-**A cryptocurrency simulator that runs on your PC: real prices, fictitious money and results reported as they are.**
+**A crypto trading desk run by agents on your PC: real prices, controlled risk and results reported as they are.**
+
+Today the desk trades with fictitious money.
 
 <sub>[Português](README.md) · **English**</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/resultado-escuro.webp">
-  <img src="docs/img/resultado-claro.webp" alt="Results screen: live simulation at 4 of 180 days, and the historical test in which the desk lost 17.4%" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/inicio-escuro.webp">
+  <img src="docs/img/inicio-claro.webp" alt="Home screen: a ring with the 72 most traded coins live, the fictitious balance at the center and what is missing for the desk to buy" width="100%">
 </picture>
 
 <sub>The app's interface is in Portuguese.</sub>
@@ -28,7 +30,17 @@
   <img src="docs/img/moedas-claro.webp" alt="Coins screen: live prices, strength, status and the desk's plan for the selected coin" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/carteira-escuro.webp">
+  <img src="docs/img/carteira-claro.webp" alt="Wallet screen: balance dial and the field to link a wallet by its public address" width="100%">
+</picture>
+
 ## Where the project stands
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/resultado-escuro.webp">
+  <img src="docs/img/resultado-claro.webp" alt="Results screen: live simulation and the past test, in which the desk lost 17.4%" width="100%">
+</picture>
 
 **No strategy has passed every test yet.** The criteria are written before measuring, and a strategy that fails is not tuned until it passes.
 
@@ -39,6 +51,7 @@
 | Holding Bitcoin | −4.4% | 67% | |
 
 - **Best agent so far:** Termostato returned 285.5% from January 2023 to June 2025, with a largest drop of 18.8%. Holding Bitcoin returned 543.9%, with a drop of 28.1%. It passed 5 of 6 criteria and failed to prove it was not luck.
+- **Your real wallet, read-only:** Phantom and other Solana wallets, MetaMask and other Ethereum wallets, or Bitcoin. It asks only for the public address, never the key.
 - **Real money is blocked.** The program has no code to send orders.
 
 ## Availability
