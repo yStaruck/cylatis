@@ -24,11 +24,11 @@ Today the desk trades with fictitious money.
 - **Four agents:** each follows a different idea, with its own wallet and journal, and is compared with simply holding Bitcoin.
 - **Risk:** the desk risks about 1% per trade, sets a stop on every one and pauses for 14 days if it falls 15%.
 - **Your real wallet, read-only:** Phantom and other Solana wallets, MetaMask and other Ethereum wallets, or Bitcoin. It asks only for the public address, never the key.
-- **Help agent:** explains the numbers in plain language with the AI on your PC. It does not decide trades.
+- **Cy, the desk guide:** says in plain language whether it is time to buy, hold, sell or wait, and why. Answers come from the rules and the data; the AI on your PC only helps explain concepts.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/moedas-escuro.webp">
-  <img src="docs/img/moedas-claro.webp" alt="Coins screen: live prices, strength, status and the desk's plan for the selected coin" width="100%">
+  <img src="docs/img/moedas-claro.webp" alt="Coins screen: live prices, the desk action for each coin and the reason" width="100%">
 </picture>
 
 <picture>

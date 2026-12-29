@@ -10,7 +10,7 @@ Hoje a mesa opera com dinheiro fictício.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/inicio-escuro.webp">
-  <img src="docs/img/inicio-claro.webp" alt="Tela Início: anel com as 72 moedas mais negociadas ao vivo, saldo fictício no centro e o que falta para a mesa comprar" width="100%">
+  <img src="docs/img/inicio-claro.webp" alt="Tela Início: anel com as 72 moedas mais negociadas, saldo fictício no centro e o Cy explicando que hoje é dia de esperar" width="100%">
 </picture>
 
 </div>
@@ -22,11 +22,11 @@ Hoje a mesa opera com dinheiro fictício.
 - **Comparação honesta:** cada resultado aparece ao lado de segurar Bitcoin e de não fazer nada.
 - **Quatro ideias em teste:** cada uma com carteira e diário próprios.
 - **Sua carteira real, só leitura:** Phantom e outras de Solana, MetaMask e outras de Ethereum, ou Bitcoin. Pede só o endereço público, nunca a chave.
-- **Agente de dúvidas:** explica em linguagem simples com a IA do seu PC. Ele não decide compras.
+- **Cy, o guia da mesa:** diz em linguagem simples se a hora é de comprar, segurar, vender ou esperar, e por quê. A resposta sai das regras e dos dados; a IA do seu PC só ajuda a explicar conceitos.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/moedas-escuro.webp">
-  <img src="docs/img/moedas-claro.webp" alt="Tela Moedas: lista com preços ao vivo, força, situação e o plano da mesa para a moeda escolhida" width="100%">
+  <img src="docs/img/moedas-claro.webp" alt="Tela Moedas: preços ao vivo, a ação da mesa para cada moeda e o motivo" width="100%">
 </picture>
 
 <picture>
@@ -38,7 +38,7 @@ Hoje a mesa opera com dinheiro fictício.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/resultado-escuro.webp">
-  <img src="docs/img/resultado-claro.webp" alt="Tela Resultado: simulação ao vivo e o teste do passado, em que a mesa perdeu 17,4%" width="100%">
+  <img src="docs/img/resultado-claro.webp" alt="Tela Resultado: carteira da mesa, média dos agentes e Bitcoin, com o aviso de que os testes do passado deram prejuízo" width="100%">
 </picture>
 
 **Nenhuma estratégia passou em todos os testes.** Quem reprova não é ajustado para passar.
